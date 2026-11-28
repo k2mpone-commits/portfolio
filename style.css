@@ -627,7 +627,7 @@ body {
   text-align: center;
   left: 50%;
   bottom: -5px;
-  transform: translateX(-50px);
+  transform: translateX(-50%);
   font-size: 17px;
   font-weight: 500;
   animation: showText 0.5s 1s linear forwards;
@@ -654,7 +654,7 @@ body {
 
 .portfolio-content {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(359px, auto));
+  grid-template-columns: repeat(auto-fit, minmax(min(359px, 100%), 1fr));
   gap: 25px;
   margin-top: 100px;
 }
@@ -811,5 +811,128 @@ body {
 
   .contact {
     padding: 70px 6%;
+  }
+}
+
+/*＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝
+  レスポンシブ対応（タブレット・スマホ）
+＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝*/
+html,
+body {
+  overflow-x: hidden;
+}
+
+@media (max-width: 900px) {
+  .about {
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px 6%;
+    text-align: center;
+  }
+
+  .about-img {
+    flex: 0 0 auto;
+    width: 240px;
+    height: 240px;
+  }
+
+  .container {
+    padding: 60px 6%;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 14px 5%;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .navbar a {
+    font-size: 14px;
+    margin-left: 12px;
+  }
+
+  .homeview {
+    height: auto;
+    min-height: 100vh;
+    padding: 100px 6% 50px;
+  }
+
+  .home-content h1 {
+    font-size: 34px;
+  }
+
+  .home-content h3 {
+    font-size: 22px;
+  }
+
+  .home-content p {
+    font-size: 16px;
+  }
+
+  .sub-title {
+    font-size: 34px;
+    padding-bottom: 40px;
+  }
+
+  .about-text h2 {
+    font-size: 36px;
+  }
+
+  .about-text h4 {
+    font-size: 20px;
+  }
+
+  .about-text p {
+    font-size: 16px;
+  }
+
+  .main-text {
+    margin-top: 100px;
+    margin-bottom: 70px;
+  }
+
+  .main-text h2 {
+    font-size: 38px;
+  }
+
+  .portfolio-content {
+    grid-template-columns: 1fr;
+    margin-top: 50px;
+  }
+
+  .layer {
+    padding: 0 20px;
+  }
+
+  .layer p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar a {
+    font-size: 12px;
+    margin-left: 8px;
+  }
+
+  .home-content h1 {
+    font-size: 28px;
+  }
+
+  .home-content h3 {
+    font-size: 19px;
+  }
+
+  .radial-bars .radial-bar {
+    width: 100%;
+  }
+
+  .contact-btn {
+    width: 100%;
   }
 }
