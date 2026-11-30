@@ -119,9 +119,11 @@ body {
   align-items: center;
   background: transparent;
   border: 1px solid #fff;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 40px;
   margin: 20px 10px 0 0;
   text-decoration: none;
   transition: 0.5s ease;
@@ -1087,6 +1089,13 @@ body {
   border: 0;
   border-radius: 10px;
   background: #fff;
+}
+
+.sns-heading {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 10px 0 5px;
 }
 
 .contact-links {
