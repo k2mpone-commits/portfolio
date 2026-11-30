@@ -1,5 +1,5 @@
 new Typed(".text", {
-  strings: ["Web Developer", "Frontend Engineer", "UI/UX Designer"],
+  strings: ["小さなサイト修正", "申込フォーム自動化", "ホームページ制作", "SNS運用サポート"],
   typeSpeed: 100,
   backSpeed: 100,
   backDelay: 1000,
