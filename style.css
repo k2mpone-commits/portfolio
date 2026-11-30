@@ -157,9 +157,6 @@ body {
   opacity: 0;
   animation: slideTop 1s ease forwards;
   animation-delay: 2s;
-  box-shadow:
-    0 0 5px cyan,
-    0 0 25px cyan;
 }
 .btn-box:hover {
   box-shadow:
@@ -267,16 +264,18 @@ body {
   font-size: 13px;
   font-weight: 600;
   border-radius: 10px;
+  border: 1px solid rgba(95, 185, 208, 0.45);
   transition:
     background 0.5s,
-    transform 0.5s;
-  box-shadow:
-    1px 1px 20px #57abc0,
-    1px 1px 40px #9fe0f1;
+    transform 0.5s,
+    box-shadow 0.5s;
 }
 
 .service-item:hover {
   transform: translateY(-10px);
+  box-shadow:
+    0 0 25px rgba(0, 238, 255, 0.45),
+    0 0 50px rgba(0, 238, 255, 0.25);
 }
 
 .service-item a {
@@ -295,9 +294,12 @@ body {
   opacity: 0;
   animation: slideTop 1s ease forwards;
   animation-delay: 2s;
+  transition: box-shadow 0.3s;
+}
+.read:hover {
   box-shadow:
-    0 0 5px cyan,
-    0 0 25px cyan;
+    0 0 15px cyan,
+    0 0 30px cyan;
 }
 .service-item a:hover {
   box-shadow:
@@ -801,7 +803,6 @@ a.row {
   font-weight: 600;
   cursor: pointer;
   transition: 0.3s;
-  box-shadow: 0 0 10px #57abc0;
 }
 
 .contact-btn:hover {
@@ -1095,7 +1096,69 @@ body {
   text-align: center;
   font-size: 22px;
   font-weight: 600;
-  margin: 10px 0 5px;
+  margin: 10px 0 24px;
+}
+
+.sns-groups {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.sns-group {
+  margin-bottom: 30px;
+}
+
+.sns-group:last-child {
+  margin-bottom: 0;
+}
+
+.sns-group-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0ef;
+  border-left: 4px solid #0ef;
+  padding-left: 12px;
+  margin-bottom: 14px;
+  letter-spacing: 0.05em;
+}
+
+.sns-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.sns-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 10px 16px;
+  background: #57abc0;
+  color: #fff;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  overflow-wrap: anywhere;
+  transition:
+    box-shadow 0.3s,
+    transform 0.3s;
+}
+
+.sns-btn:hover {
+  box-shadow:
+    0 0 15px cyan,
+    0 0 30px cyan;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .sns-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .contact-links {
