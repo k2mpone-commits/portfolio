@@ -1101,6 +1101,16 @@ body {
   margin-left: 10px;
 }
 
+/* Blog＆活動カード内では、ボタンを本文の直後に置く（サービスのボタン下揃えを打ち消す） */
+.now .service-item .read {
+  margin-top: 20px;
+}
+
+.now .service-item .read + .read {
+  margin-left: 0;
+  margin-top: 10px;
+}
+
 .insta-feed {
   width: 100%;
 }
