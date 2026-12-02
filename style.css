@@ -885,6 +885,7 @@ body {
     height: auto;
     min-height: 100vh;
     padding: 100px 6% 50px;
+    background-position: 82% center;
   }
 
   .home-content h1 {
